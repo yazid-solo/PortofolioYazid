@@ -24,6 +24,7 @@ const NAV_LINKS = [
 
 export default function Header({ theme, motion, onToggleTheme, onToggleMotion, onToast }: Props) {
   const [open, setOpen] = useState(false);
+  const [logoOk, setLogoOk] = useState(true);
 
   // tutup nav ketika resize > 860px
   useEffect(() => {
@@ -40,10 +41,27 @@ export default function Header({ theme, motion, onToggleTheme, onToggleMotion, o
     <header className={"site-header" + (open ? " nav-open" : "")} id="top">
       <nav className="nav container" aria-label="Navigasi utama">
         <a className="brand" href="#top" aria-label="Kembali ke atas" onClick={closeNav}>
-          <div className="monogram" aria-hidden="true">{profile.initials}</div>
+          {/* Logo brand (fallback ke monogram kalau file tidak ada) */}
+          {profile.logoUrl && logoOk ? (
+            <img
+              className="brandLogo"
+              src={profile.logoUrl}
+              alt={profile.logoAlt}
+              width={42}
+              height={42}
+              loading="eager"
+              decoding="async"
+              onError={() => setLogoOk(false)}
+            />
+          ) : (
+            <div className="monogram" aria-hidden="true">{profile.initials}</div>
+          )}
+
           <div className="txt">
             <strong>{profile.name}</strong>
-            <span>{profile.title} • {profile.location}</span>
+            <span>
+              {profile.title} • {profile.location}
+            </span>
           </div>
         </a>
 

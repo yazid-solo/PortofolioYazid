@@ -97,7 +97,7 @@ export default function About() {
             <h3 style={{ margin: "0 0 12px", letterSpacing: "-0.01em" }}>Ringkasan singkat</h3>
 
             <p className="muted" style={{ margin: 0 }}>
-              Saat ini saya sedang memperkuat dasar Web Development (HTML, CSS, JavaScript) dan praktik pemrograman.
+              Saat ini saya sedang memperkuat dasar Web Development (HTML, CSS, JavaScript, Python) dan praktik pemrograman.
               Saya terbuka untuk peran <strong>frontend / backend / fullstack</strong> di level{" "}
               <strong>magang</strong> atau <strong>entry-level</strong>, terutama yang memberi ruang untuk belajar dan bertumbuh.
             </p>

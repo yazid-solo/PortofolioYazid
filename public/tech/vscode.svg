@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="VS">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="h" cx="30%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#g)"/>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#h)"/>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle"
+        font-family="Inter,system-ui,Segoe UI,Roboto,Arial" font-size="22"
+        font-weight="900" fill="#071018">VS</text>
+  <text x="32" y="50" text-anchor="middle"
+        font-family="Inter,system-ui,Segoe UI,Roboto,Arial" font-size="10"
+        font-weight="800" fill="#071018" opacity=".85">Code</text>
+</svg>
